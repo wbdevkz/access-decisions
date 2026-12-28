@@ -1,5 +1,7 @@
 # Access decisions · Go
 
+[Java 17–21 implementation](java/) · [Compare two recorded runs](https://wbdevkz.github.io/java-backend-lab/#Access)
+
 A local policy decision service with exact resource scoping, explicit deny precedence and expiring grants. Built with Codex as an interview exercise. Go 1.23+, standard library only.
 
 ```sh
